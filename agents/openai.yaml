@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft Texture Art"
+  short_description: "Draw and verify native-grid Minecraft textures"
+  default_prompt: "Use $minecraft-texture-art to draw or revise this Minecraft texture and show its native PNG."
